@@ -12,3 +12,4 @@
 /Users/yanjun/Library/CloudStorage/OneDrive-Personal/5_codes/c#/hello_world/obj/Debug/net10.0/hello_world.pdb
 /Users/yanjun/Library/CloudStorage/OneDrive-Personal/5_codes/c#/hello_world/obj/Debug/net10.0/hello_world.genruntimeconfig.cache
 /Users/yanjun/Library/CloudStorage/OneDrive-Personal/5_codes/c#/hello_world/obj/Debug/net10.0/ref/hello_world.dll
+/Users/yanjun/Library/CloudStorage/OneDrive-Personal/5_codes/c#/hello_world/obj/Debug/net10.0/hello_world.sourcelink.json
